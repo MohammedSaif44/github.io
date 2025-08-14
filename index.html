@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mohammed | Full Stack .NET Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+<!-- Header & Navigation -->
+<header class="header" id="header">
+  <div class="container">
+    <nav>
+      <div class="logo">Mohammed</div>
+
+      <!-- Hamburger Button (Mobile) -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Desktop Nav (Hidden on Mobile) -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="dark-mode-item">
+          <button id="darkModeToggle"><i class="fas fa-moon"></i> <span>Dark Mode</span></button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- Side Menu (Mobile) -->
+<div class="side-menu" id="sideMenu">
+  <div class="menu-header">
+    <div class="logo">Mohammed</div>
+    <button class="close-btn" id="closeMenu">&times;</button>
+  </div>
+  <ul class="menu-list">
+    <li><a href="#about" onclick="closeMenu()">About</a></li>
+    <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+    <li><a href="#training" onclick="closeMenu()">Training</a></li>
+    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    <li>
+      <button id="darkModeToggleSide"><i class="fas fa-moon"></i> <span>Dark Mode</span></button>
+    </li>
+  </ul>
+</div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content" data-animation="fade-in-up">
+          <!-- Profile Picture -->
+      <div class="profile-image">
+        <img src="images/WhatsApp Image 2025-02-10 at 11.38.59 PM.jpeg" alt="Mohammed" class="profile-pic">
+      </div>
+        <h1>Hi, I'm <span class="highlight">Mohammed</span></h1>
+        <p class="subtitle">Full Stack .NET Developer | Software Engineering Graduate</p>
+        <p class="description">
+          Passionate about building robust, scalable web applications using modern .NET technologies and clean code practices.
+        </p>
+        <a href="#contact" class="btn btn-primary">Let’s Work Together</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <!-- About Section -->
+<section id="about" class="section about" data-animation="fade-in-up">
+  <div class="container">
+    <h2>About Me</h2>
+    <div class="about-content">
+    
+
+      <!-- About Text -->
+      <div class="about-text">
+        <p>
+          I am a graduate of the <strong>Faculty of Computers and Information</strong>, specializing in <strong>Software Engineering</strong>.
+          As a dedicated <strong>Full Stack .NET Developer</strong>, I combine strong backend logic with intuitive frontend experiences.
+        </p>
+        <p>
+          My journey in software development has been driven by a passion for problem-solving and a commitment to writing clean, maintainable code.
+          I thrive in collaborative environments and enjoy turning complex requirements into elegant, user-friendly solutions.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section skills" data-animation="fade-in-up">
+  <div class="container">
+    <h2>My Expertise</h2>
+    <p class="section-subtitle">
+      I specialize in building scalable, secure, and high-performance full-stack applications using modern .NET technologies.
+    </p>
+
+    <div class="skills-grid">
+      <!-- Backend -->
+      <div class="skill-card" data-skill="95">
+        <div class="skill-icon"><i class="fas fa-server"></i></div>
+        <h3>Backend Development</h3>
+        <p>Architecting robust APIs and services using ASP.NET Core, C#, Entity Framework, and clean architecture patterns.</p>
+        <div class="skill-progress">
+          <span class="progress-fill"></span>
+          <span class="skill-percent">95%</span>
+        </div>
+      </div>
+
+      <!-- Frontend -->
+      <div class="skill-card" data-skill="80" style="animation-delay: 0.2s">
+        <div class="skill-icon"><i class="fas fa-code"></i></div>
+        <h3>Frontend Development</h3>
+        <p>Creating responsive, accessible UIs with HTML5, CSS3, JavaScript, Bootstrap, and jQuery for seamless user experiences.</p>
+        <div class="skill-progress">
+          <span class="progress-fill"></span>
+          <span class="skill-percent">80%</span>
+        </div>
+      </div>
+
+      <!-- Databases -->
+      <div class="skill-card" data-skill="85" style="animation-delay: 0.4s">
+        <div class="skill-icon"><i class="fas fa-database"></i></div>
+        <h3>Database Design & Optimization</h3>
+        <p>Designing efficient schemas and optimizing queries in MS SQL Server and MySQL with Entity Framework integration.</p>
+        <div class="skill-progress">
+          <span class="progress-fill"></span>
+          <span class="skill-percent">85%</span>
+        </div>
+      </div>
+
+      <!-- API Development -->
+      <div class="skill-card" data-skill="90" style="animation-delay: 0.6s">
+        <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
+        <h3>RESTful API Development</h3>
+        <p>Building secure, well-documented APIs using ASP.NET Web API, Swagger, and best practices in stateless communication.</p>
+        <div class="skill-progress">
+          <span class="progress-fill"></span>
+          <span class="skill-percent">90%</span>
+        </div>
+      </div>
+
+      <!-- Version Control -->
+      <div class="skill-card" data-skill="88" style="animation-delay: 0.8s">
+        <div class="skill-icon"><i class="fas fa-clone"></i></div>
+        <h3>Version Control & CI</h3>
+        <p>Managing codebases with Git and GitHub, implementing branching strategies, and collaborating in team environments.</p>
+        <div class="skill-progress">
+          <span class="progress-fill"></span>
+          <span class="skill-percent">88%</span>
+        </div>
+      </div>
+
+     
+    </div>
+  </div>
+</section>
+
+  <!-- Training Section -->
+  <section id="training" class="section training" data-animation="fade-in-up">
+    <div class="container">
+      <h2>Professional Training</h2>
+      <div class="timeline">
+        <div class="timeline-item" data-animation="slide-up">
+          <h3>Digital Egypt Pioneers Initiative (DEPI)</h3>
+          <p>Advanced software development training with focus on C#, OOP, databases, and real-world project delivery.</p>
+        </div>
+        <div class="timeline-item" data-animation="slide-up" style="animation-delay: 0.3s">
+          <h3>National Telecommunication Institute (NTI)</h3>
+          <p>Full Stack Development Program covering frontend, backend, APIs, and deployment using modern web stacks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact" data-animation="fade-in-up">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <div class="contact-info">
+        <p><i class="fas fa-phone"></i> <a href="tel:+201121058950">+2 01121058950</a></p>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:mohasaif421@gmail.com">mohasaif421@gmail.com</a></p>
+        <div class="social-links">
+          <a href="https://github.com/MohammedSaif44" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/mohamed-saif-3ba3a723b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://wa.me/201121058950" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <a href="#contact" class="btn btn-outline">Say Hello 👋</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Mohammed. Crafted with <i class="fas fa-code"></i> and passion.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
